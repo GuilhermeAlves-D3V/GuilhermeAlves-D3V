@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Guilherme Alves — Software &amp; Systems Engineering">
+  <rect x="0.5" y="0.5" width="839" height="199" rx="12" fill="#f6f7f9" stroke="#d8dee6"/>
+  <rect x="1" y="1" width="838" height="32" rx="11" fill="#ffffff"/>
+  <line x1="1" y1="33" x2="839" y2="33" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="22" cy="17" r="4" fill="#cbd5e1"/>
+  <circle cx="36" cy="17" r="4" fill="#cbd5e1"/>
+  <circle cx="50" cy="17" r="4" fill="#cbd5e1"/>
+  <text x="70" y="21" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">guilherme@ericeira:~</text>
+  <rect x="700" y="9" width="120" height="16" rx="4" fill="#edf0f4" stroke="#cbd5e1"/>
+  <circle cx="712" cy="17" r="3" fill="#0f766e"/>
+  <text x="722" y="20" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">ISCTE-IUL · CCNA</text>
+
+  <text x="32" y="76" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.5">Guilherme Alves</text>
+  <text x="32" y="106" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">MSc Computer Engineering · ISCTE-IUL · Lisboa / Ericeira, PT</text>
+  <text x="32" y="134" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Full-Stack Web · Self-Hosted Systems &amp; IoT · Networking · AI Tooling</text>
+
+  <rect x="32" y="152" width="112" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="168" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Go · TS · Python</text>
+  <rect x="152" y="152" width="128" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="164" y="168" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">React · Fastify</text>
+  <rect x="288" y="152" width="142" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="300" y="168" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Raspberry Pi · MQTT</text>
+
+  <g transform="translate(575, 48)">
+    <rect x="0" y="0" width="236" height="132" rx="10" fill="#ffffff" stroke="#d8dee6"/>
+    <line x1="48" y1="42" x2="118" y2="42" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="118" y1="42" x2="188" y2="42" stroke="#0f766e" stroke-width="1.5"/>
+    <line x1="48" y1="42" x2="84" y2="92" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="118" y1="42" x2="84" y2="92" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="118" y1="42" x2="154" y2="92" stroke="#0f766e" stroke-width="1.5"/>
+    <line x1="188" y1="42" x2="154" y2="92" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <circle cx="48" cy="42" r="7" fill="#f6f7f9" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="118" cy="42" r="8" fill="#f6f7f9" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="188" cy="42" r="7" fill="#f6f7f9" stroke="#0f766e" stroke-width="1.5"/>
+    <circle cx="84" cy="92" r="7" fill="#f6f7f9" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="154" cy="92" r="7" fill="#f6f7f9" stroke="#0f766e" stroke-width="1.5"/>
+
+    <text x="16" y="118" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">mesh: tailscale · caddy · pwa</text>
+  </g>
+</svg>

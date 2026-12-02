@@ -1,11 +1,52 @@
-## Hi there 👋
+<a href="https://guilhermealves-d3v.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Guilherme Alves — Software &amp; Systems Engineering" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
+</a>
 
+MSc Computer Engineering student at **ISCTE-IUL** (BSc 2023–2026) and **CCNA** candidate based in **Lisboa / Ericeira, Portugal**.
+I build full-stack web apps, self-hosted Raspberry Pi and IoT systems, and practical AI automation tooling.
+Previously Software Developer at **Fundo de Apoio Municipal (FAM)** and IT Support Assistant at **TourOne Lda**.
 
-I´m Guilherme, a 21 year old developer from Portugal.<br>Bachelors in Computer Engineering from ISCTE-IUL - 2026.<br>Looking to improve my skills and collab on more projects.<br>Working on my CCNA.
+**Interactive Portfolio:** [guilhermealves-d3v.github.io](https://guilhermealves-d3v.github.io) · **LinkedIn:** [linkedin.com/in/guilherme-alves-217b90411](https://linkedin.com/in/guilherme-alves-217b90411) · **Email:** [guilherme.gpr.alves@gmail.com](mailto:guilherme.gpr.alves@gmail.com)
 
+---
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/guilherme.alves.33) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/guilherme-alves-217b90411) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:guilherme.gpr.alves@gmail.com) 
+### Selected Work
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+| Project | Focus | Stack | Links |
+|---|---|---|---|
+| **Radium** | Personal online radio & party-mode deck with AzuraCast stream sync and listener song requests | TypeScript, Fastify, React, Vite PWA | [Repo](https://github.com/GuilhermeAlves-D3V/Radium) · [Live](https://radium-api-inky.vercel.app) |
+| **App Casa** | Low-footprint family IoT PWA for EV telemetry, Xiaomi vacuum, lights & PIN-gated gates on Raspberry Pi 4B | Go, React, TypeScript, MQTT, Tailscale | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-app-casa) |
+| **Agent War Room** | Multi-agent workspace with configurable personas, planning authority, and Human-in-the-Middle gates | Next.js, TypeScript | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-war-room) |
+| **RPI HomeLab Hub** | Self-hosted staging & static sites on ARM64 with zero open router ports | Docker, Caddy, Cloudflare Tunnel, Tailscale, CI | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-rpi-hub) |
+| **GymPWA** | Offline-first workout & rest-timer PWA with Web Audio synthesis and vibration feedback | Vanilla ES6+, Service Worker, Web Audio API | [Repo](https://github.com/GuilhermeAlves-D3V/GymPWA) · [Live](https://gym-pwa-ten.vercel.app) |
+| **MusicWebsite** | Full-stack music discovery platform with Deezer API import, token auth, and staff curation | Django 6 DRF, React 19, SQLite | [Repo](https://github.com/GuilhermeAlves-D3V/MusicWebsite) |
+
+More on GitHub: [StickyFlow](https://github.com/GuilhermeAlves-D3V/StickyFlow) ([Live](https://sticky-flow-ten.vercel.app)) · [AtariGo](https://github.com/GuilhermeAlves-D3V/AtariGo) (Scala 3) · [DonkeyKong-POO](https://github.com/GuilhermeAlves-D3V/DonkeyKong-POO) (Java) · [InstagramFilter](https://github.com/GuilhermeAlves-D3V/InstagramFilter) (Python)
+
+---
+
+### Engineering Toolkit
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | Java, Python, TypeScript, JavaScript, Go, C, Scala 3, SQL, Bash, PowerShell |
+| **Web & APIs** | React, Next.js, Fastify, Express.js, Spring Boot, Django REST Framework, PWAs |
+| **Systems & Infra** | Raspberry Pi (ARM64), Docker Compose, Caddy, Tailscale, Cloudflare Tunnel, MQTT, Home Assistant, GitHub Actions |
+| **CS & Networking** | CCNA (in progress), TCP/IP, Reverse Proxies, Data Structures, OOP & Multiparadigm Design |
+
+---
+
+### Interactive Terminal
+
+Open [guilhermealves-d3v.github.io](https://guilhermealves-d3v.github.io) to explore live project micro-demos, switch between EN / PT-PT, or run commands in the workbench terminal:
+
+```bash
+$ whoami
+$ traceroute guilherme
+$ open radium
+$ sudo hire-me
+```
