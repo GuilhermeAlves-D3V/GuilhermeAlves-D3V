@@ -6,26 +6,35 @@
   </picture>
 </a>
 
-MSc Computer Engineering student at **ISCTE-IUL** (BSc 2023–2026) and **CCNA** candidate based in **Lisboa / Ericeira, Portugal**.
-I build full-stack web apps, self-hosted Raspberry Pi and IoT systems, and practical AI automation tooling.
-Previously Software Developer at **Fundo de Apoio Municipal (FAM)** and IT Support Assistant at **TourOne Lda**.
-
-**Interactive Portfolio:** [guilhermealves-d3v.github.io](https://guilhermealves-d3v.github.io) · **LinkedIn:** [linkedin.com/in/guilherme-alves-217b90411](https://linkedin.com/in/guilherme-alves-217b90411) · **Email:** [guilherme.gpr.alves@gmail.com](mailto:guilherme.gpr.alves@gmail.com)
+<p align="center">
+  <strong>Portfolio:</strong> <a href="https://guilhermealves-d3v.github.io">guilhermealves-d3v.github.io</a> ·
+  <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/guilherme-alves-217b90411">guilherme-alves</a> ·
+  <strong>Email:</strong> <a href="mailto:guilherme.gpr.alves@gmail.com">guilherme.gpr.alves@gmail.com</a>
+</p>
 
 ---
 
-### Selected Work
+### About
+
+MSc Computer Engineering student at **ISCTE-IUL** (BSc 2023–2026) and **CCNA** candidate based in **Lisboa / Ericeira, Portugal**.  
+I build full-stack web applications, self-hosted Raspberry Pi and IoT systems, and practical automation tooling.  
+Previously Software Developer at **Fundo de Apoio Municipal (FAM)** and IT Support Assistant at **TourOne Lda**.
+
+---
+
+### Projects
 
 | Project | Focus | Stack | Links |
 |---|---|---|---|
-| **Radium** | Personal online radio & party-mode deck with AzuraCast stream sync and listener song requests | TypeScript, Fastify, React, Vite PWA | [Repo](https://github.com/GuilhermeAlves-D3V/Radium) · [Live](https://radium-api-inky.vercel.app) |
-| **App Casa** | Low-footprint family IoT PWA for EV telemetry, Xiaomi vacuum, lights & PIN-gated gates on Raspberry Pi 4B | Go, React, TypeScript, MQTT, Tailscale | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-app-casa) |
-| **Agent War Room** | Multi-agent workspace with configurable personas, planning authority, and Human-in-the-Middle gates | Next.js, TypeScript | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-war-room) |
-| **RPI HomeLab Hub** | Self-hosted staging & static sites on ARM64 with zero open router ports | Docker, Caddy, Cloudflare Tunnel, Tailscale, CI | [Interactive Case Study](https://guilhermealves-d3v.github.io/#project-rpi-hub) |
-| **GymPWA** | Offline-first workout & rest-timer PWA with Web Audio synthesis and vibration feedback | Vanilla ES6+, Service Worker, Web Audio API | [Repo](https://github.com/GuilhermeAlves-D3V/GymPWA) · [Live](https://gym-pwa-ten.vercel.app) |
-| **MusicWebsite** | Full-stack music discovery platform with Deezer API import, token auth, and staff curation | Django 6 DRF, React 19, SQLite | [Repo](https://github.com/GuilhermeAlves-D3V/MusicWebsite) |
+| **Radium** | Self-hosted house party jukebox &amp; karaoke TV powered by YouTube Music &amp; LRCLIB | TypeScript, Fastify, React, Vite | [Repo](https://github.com/GuilhermeAlves-D3V/Radium) |
+| **App Casa** *(MyHome)* | Low-footprint family IoT PWA for EV telemetry, vacuum, lights &amp; PIN-gated gates | Go, React, TypeScript, MQTT, Tailscale | [Portfolio](https://guilhermealves-d3v.github.io/#projects) |
+| **Agent War Room** | Multi-agent workspace with configurable personas, planning authority &amp; HITL gates | Next.js, TypeScript | [Portfolio](https://guilhermealves-d3v.github.io/#projects) |
+| **RPI HomeLab Hub** | Self-hosted staging &amp; static sites on ARM64 with zero open router ports | Docker, Caddy, Cloudflare Tunnel, Tailscale | [Portfolio](https://guilhermealves-d3v.github.io/#projects) |
+| **GymPWA** | Offline-first workout &amp; rest-timer PWA with Web Audio synthesis | Vanilla ES6+, Service Worker, Web Audio | [Repo](https://github.com/GuilhermeAlves-D3V/GymPWA) |
+| **MusicWebsite** | Full-stack music discovery platform with Deezer API import &amp; token auth | Django DRF, React 19, SQLite | [Repo](https://github.com/GuilhermeAlves-D3V/MusicWebsite) |
+| **StickyFlow** | Minimalist sticky notes web app | React, TypeScript, Vite | [Repo](https://github.com/GuilhermeAlves-D3V/StickyFlow) |
 
-More on GitHub: [StickyFlow](https://github.com/GuilhermeAlves-D3V/StickyFlow) ([Live](https://sticky-flow-ten.vercel.app)) · [AtariGo](https://github.com/GuilhermeAlves-D3V/AtariGo) (Scala 3) · [DonkeyKong-POO](https://github.com/GuilhermeAlves-D3V/DonkeyKong-POO) (Java) · [InstagramFilter](https://github.com/GuilhermeAlves-D3V/InstagramFilter) (Python)
+More repositories: [AtariGo](https://github.com/GuilhermeAlves-D3V/AtariGo) (Scala 3) · [DonkeyKong-POO](https://github.com/GuilhermeAlves-D3V/DonkeyKong-POO) (Java) · [PowerShellModules](https://github.com/GuilhermeAlves-D3V/PowerShellModules) · [InstagramFilter](https://github.com/GuilhermeAlves-D3V/InstagramFilter) (Python) · [AutoTyper](https://github.com/GuilhermeAlves-D3V/AutoTyper)
 
 ---
 
@@ -33,20 +42,7 @@ More on GitHub: [StickyFlow](https://github.com/GuilhermeAlves-D3V/StickyFlow) (
 
 | Domain | Technologies |
 |---|---|
-| **Languages** | Java, Python, TypeScript, JavaScript, Go, C, Scala 3, SQL, Bash, PowerShell |
-| **Web & APIs** | React, Next.js, Fastify, Express.js, Spring Boot, Django REST Framework, PWAs |
-| **Systems & Infra** | Raspberry Pi (ARM64), Docker Compose, Caddy, Tailscale, Cloudflare Tunnel, MQTT, Home Assistant, GitHub Actions |
-| **CS & Networking** | CCNA (in progress), TCP/IP, Reverse Proxies, Data Structures, OOP & Multiparadigm Design |
-
----
-
-### Interactive Terminal
-
-Open [guilhermealves-d3v.github.io](https://guilhermealves-d3v.github.io) to explore live project micro-demos, switch between EN / PT-PT, or run commands in the workbench terminal:
-
-```bash
-$ whoami
-$ traceroute guilherme
-$ open radium
-$ sudo hire-me
-```
+| **Languages** | TypeScript, JavaScript, Python, Java, Go, C, Scala 3, SQL, Bash, PowerShell |
+| **Web &amp; APIs** | React, Next.js, Fastify, Express, Django REST Framework, Spring Boot, PWAs |
+| **Systems &amp; Infra** | Raspberry Pi (ARM64), Docker, Caddy, Tailscale, Cloudflare Tunnel, MQTT, GitHub Actions |
+| **CS &amp; Networking** | CCNA (in progress), TCP/IP, Reverse Proxies, Data Structures, OOP &amp; Multiparadigm Design |
